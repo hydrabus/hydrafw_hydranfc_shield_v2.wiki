@@ -1,5 +1,5 @@
 # [Home](https://github.com/hydrabus/hydrafw/wiki)
-# Getting-Started-with-HydraBus
+# Getting-Started-with-HydraBus Flash/Use HydraFW
   * [Windows](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux)
 
