@@ -3,7 +3,7 @@
   * [Windows](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux)
 
-# How to Build/Flash/Use HydraFW for HydraBus+HydraNFC Shield v2
+# How to Build/Flash/Use HydraFW
   * [Windows](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
 
