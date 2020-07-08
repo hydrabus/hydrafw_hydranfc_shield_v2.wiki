@@ -8,3 +8,7 @@ The [HydraBus+HydraNFC Shield v2(hardware)](http://hydrabus.com) with [HydraFW (
 * For project status and information about HydraBus, visit the main HydraBus page at https://github.com/hydrabus/hydrabus or on official web site http://hydrabus.com
 
 * For HydraFW native HydraBus/HydraNFC Shield v2 firmware changeLog see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/blob/master/CHANGELOG.md
+
+# Getting-Started-with-HydraBus Flash/Use HydraFW with HydraBus and HydraNFC Shield v2
+  * [Windows](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-windows)
+  * [Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-flash-and-use-hydrafw-on-linux)
