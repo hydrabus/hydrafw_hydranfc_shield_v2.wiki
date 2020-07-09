@@ -39,6 +39,7 @@ Before to execute those steps you shall [Build the firmware](https://github.com/
 > Note: You can also do that step with an HydraNFC connected on Top (or any other official shield)
 
 > If you have some problems to enter USB DFU remove all wires/extension connected (on J1/J2/J3) and connect BOOT0 & BOOT1 like described hereafter(it works on any revision of HydraBus Board).
+![HydraBus board USB DFU mode](https://raw.githubusercontent.com/hydrabus/hydrafw/master/HydraBus_board.jpg)
 
 #### 3) Connect MicroUsb cable from PC to HydraBus USB1 board
 > Note: USB DFU is working only on HydraBus USB1 (USB2 cannot be used for that)
