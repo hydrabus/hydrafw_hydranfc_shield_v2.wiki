@@ -9,8 +9,8 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 - [ ] Scan with options to scan tag NFC-A/B/V/F or all
 - [ ] Emulation ISO 14443A Tag UID
 - [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data URI/Text/Image (from SD card file)
-- [ ] Read Vicinity (NFC-V) tag
-- [ ] Write Vicinity (NFC-V) tag
+- [ ] Read Vicinity (NFC-V) tag data
+- [ ] Write Vicinity (NFC-V) tag data
 - [ ] Emulation Mifare Ultra Light tag
 - [ ] Read Mifare Ultra Light tag
 - [ ] Write Mifare Ultra Light tag
