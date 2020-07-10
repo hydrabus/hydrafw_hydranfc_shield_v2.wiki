@@ -1,0 +1,26 @@
+The first place to look for open tasks that you can help with is the [Issues List](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/issues).
+
+The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks(or other tasks...).
+Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus) and contact bvernoux), then email(https://hydrabus.com/contact).
+
+### HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
+- [ ] Write documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
+- [ ] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
+- [ ] Scan with options to scan tag NFC-A/B/V/F or all
+- [ ] Emulation ISO 14443A Tag UID
+- [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data URI/Text/Image (from SD card file)
+- [ ] Read Vicinity (NFC-V) tag
+- [ ] Write Vicinity (NFC-V) tag
+- [ ] Emulation Mifare Ultra Light tag
+- [ ] Read Mifare Ultra Light tag
+- [ ] Write Mifare Ultra Light tag
+- [ ] Clone Mifare Ultra Light tag 
+  - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
+    - [ ] Read Mifare Ultra Light card then Emulate it 
+    - [ ] Add optional `filename` to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
+- [ ] Read Mifare Classic tag
+- [ ] Write Mifare Classic tag
+- [ ] Emulation Vicinity (NFC-V) tag
+...
+
+- [ ] Emulation Mifare Classic tag
