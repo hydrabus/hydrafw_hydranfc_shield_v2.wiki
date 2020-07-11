@@ -5,7 +5,7 @@ The [HydraBus+HydraNFC Shield v2(hardware)](http://hydrabus.com) with [HydraFW (
 
 * For NFC support you can plug on top of HydraBus an HydraNFC Shield v2 for more details on HydraNFC Shield v2 see https://hydrabus.com/hydranfc-shield-v2-specifications
 
-* For project status and information about HydraBus, visit the main HydraBus page at https://github.com/hydrabus/hydrabus or on official web site http://hydrabus.com
+* For project status and information about HydraBus, Twitter https://twitter.com/hydrabus, visit the main HydraBus page at https://github.com/hydrabus/hydrabus or on official web site http://hydrabus.com
 
 * For HydraFW native HydraBus/HydraNFC Shield v2 firmware changeLog see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/blob/master/CHANGELOG.md
 
