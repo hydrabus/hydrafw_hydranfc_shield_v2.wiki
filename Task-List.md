@@ -5,8 +5,10 @@ Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channel
 
 ### HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
 - [ ] Write documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
-- [ ] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms) (Work In Progress bvernoux)
-- [ ] Scan with options to scan tag NFC-A/B/V/F or ALL (Work In Progress bvernoux)
+- [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
+  - Added on 12 July 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614
+- [x] Scan with options to scan tag NFC-A/B/V/F or ALL (Work In Progress bvernoux)
+  - Added on 12 July 2020  in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614
 - [ ] Emulation ISO 14443A Tag UID
 - [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data URI/Text/Image (from SD card file)
 - [ ] Read Vicinity (NFC-V) tag data
