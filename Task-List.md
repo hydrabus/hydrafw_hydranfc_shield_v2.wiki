@@ -3,6 +3,11 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks(or other tasks...).
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus) and contact bvernoux), then email(https://hydrabus.com/contact).
 
+HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly build (tested with Nightly build from 11 July 2020)
+- https://github.com/hydrabus/st25r3916_decoder_dumps_sigrok
+- Waiting st25r3916 spi decoder pull request to be integrated in official libsigrokdecode https://github.com/sigrokproject/libsigrokdecode/pull/37
+- Waiting st25r3916 spi dumps pull request to be integrated in official sigrok-dumps https://github.com/sigrokproject/sigrok-dumps/pull/21
+
 ### HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
 - [ ] Write documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
 - [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
