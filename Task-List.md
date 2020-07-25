@@ -27,6 +27,14 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] Add parameters to measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
+#### Debug
+- [ ] Send direct command
+- [ ] Set Mode (NFCA/B/V/F/Custom) & Speed (Guard Time, FDT Listen, FDT Poll, tx-speed, rx-speed)
+- [ ] Analog Test and Observation (Test Output CSI/CSO)
+- [ ] TxRxNBytes (FrameWaitingTime, Raw byte data to send in Hex format, with options CRC_TX_AUTO...)
+- [ ] Transparent mode
+- [ ] Special stream mode
+
 #### Reader/Writer
 - [ ] Read / Write NFC Forum (ISO 14443A) Type 1 Tag
 - [ ] Read / Write NFC Forum (ISO 14443A) Type 2 Tag
