@@ -9,25 +9,57 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - Waiting st25r3916 spi dumps pull request to be integrated in official sigrok-dumps https://github.com/sigrokproject/sigrok-dumps/pull/21
 
 ### HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
+#### Documentation / Wiki
 - [ ] Write documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
+
+#### Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
 - [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
   - Added on 12 July 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614
 - [x] Scan with options to scan tag NFC-A/B/ST25TB/V/F or ALL (NFC-A/B/V/F)
   - Added on 12 July 2020  in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614
-- [ ] Emulation ISO 14443A Tag UID
-- [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data URI/Text/Image (from SD card file)
-- [ ] Read Vicinity (NFC-V) tag data
+- [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
+- [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
+- [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
+
+#### Antenna features
+- [ ] Automatic tuning of the Antenna (AAT_A(Serial Capacitance) / AAT_B(Parallel Capacitance))
+- [ ] Manual tuning of the Antenna (to be done without any tag in final environment)
+- [ ] Add parameters to measure Antenna Amplitude(Vpp) and Phase(in °)
+- [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
+
+#### Reader/Writer
+- [ ] Read / Write NFC Forum (ISO 14443A) Type 1 Tag
+- [ ] Read / Write NFC Forum (ISO 14443A) Type 2 Tag
+
 - [ ] Write Vicinity (NFC-V) tag data
-- [ ] Emulation Mifare Ultra Light tag
+- [ ] Read Vicinity (NFC-V) tag data
+
 - [ ] Read Mifare Ultra Light tag
 - [ ] Write Mifare Ultra Light tag
+
+- [ ] Read Mifare Classic tag
+- [ ] Write Mifare Classic tag
+
+- [ ] BBIO_NFC_READER supporting Mifare Ultra Light and Mifare Classic tags
+
+#### Sniffer ISO 14443A
+- [ ] Sniffer ISO 14443A 106 kbit/s (for both side PICC / PCD)
+- [ ] BBIO_NFC_SNIFFER
+
+#### Emulation ISO 14443A
+- [ ] Emulation ISO 14443A Tag UID
+- [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data URI/Text/Image (from SD card file)
+
+- [ ] Emulation Mifare Ultra Light tag
 - [ ] Clone Mifare Ultra Light tag 
   - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
     - [ ] Read Mifare Ultra Light card then Emulate it 
     - [ ] Add optional `filename` to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
-- [ ] Read Mifare Classic tag
-- [ ] Write Mifare Classic tag
+
 - [ ] Emulation Vicinity (NFC-V) tag
 ...
 
 - [ ] Emulation Mifare Classic tag
+- [ ] BBIO_NFC_EMULATION supporting Mifare Ultra Light and Mifare Classic tags
+
+
