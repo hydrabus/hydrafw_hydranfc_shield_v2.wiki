@@ -40,7 +40,7 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] Transparent mode
 - [ ] Special stream mode
 
-#### Reader/Writer
+#### NFC Reader/Writer
 - [ ] Read / Write NFC Forum (ISO 14443A) Type 1 Tag
 - [ ] Read / Write NFC Forum (ISO 14443A) Type 2 Tag
 
@@ -55,11 +55,11 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 
 - [ ] BBIO_NFC_READER supporting Mifare Ultra Light and Mifare Classic tags
 
-#### Sniffer ISO 14443A
+#### NFC Sniffer ISO 14443A
 - [ ] Sniffer ISO 14443A 106 kbit/s (for both side PICC / PCD)
 - [ ] BBIO_NFC_SNIFFER
 
-#### Emulation ISO 14443A
+#### NFC Emulation ISO 14443A
 - [ ] Emulation ISO 14443A Tag UID
 - [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data URI/Text/Image (from SD card file)
 
