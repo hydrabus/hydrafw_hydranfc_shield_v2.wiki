@@ -17,8 +17,8 @@ The [HydraBus+HydraNFC Shield v2(hardware)](http://hydrabus.com) with [HydraFW (
   * [Windows](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
 
-### Developer How to Debug HydraFW with STM32CubeIDE 1.3.x
-  *  Work In progress using [STLINK-V3SET](https://www.st.com/en/development-tools/stlink-v3set.html) which is heavily recommended
+### Developer How to Debug HydraFW with STM32CubeIDE & STLINK-V3SET
+  * [Windows & Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-debug-hydrafw-stm32cubeide)
 
 ### How to Help
   * [Task List](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Task-List)
