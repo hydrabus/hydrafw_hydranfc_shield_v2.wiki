@@ -128,10 +128,10 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
   * Select `Debugger` Tab and configure it like in picture
     * When all is configured click on `Debug` button
         ![Debug hydrafw_hydranfc_shield_v2 Debugger](Debug_hydrafw_hydranfc_shield_v2_Debugger.jpg)
-  * Debug session is started and program is stopped in start of main() code
+  * Debug session is started and program is stopped in start of main() code  (you can click on on `Resume (F8)`)
         ![Debug hydrafw_hydranfc_shield_v2 start session](Debug_hydrafw_hydranfc_shield_v2.jpg)
 
-## 8) Advanced debugging with SWO and STM32CUbeIDE Serial Wire Viewer(SWV)
+## 8) Advanced debugging with SWO and STM32CubeIDE Serial Wire Viewer(SWV)
   * Select menu `Window -> Show View -> SVW` to add all different Serial Wire Viewer features
     ![Debug Advanced SWO Serial_Wire_Viewer menu](Debug_Advanced_SWO_Serial_Wire_Viewer_Menu.jpg)
     * Add `SWV TraceLog`, `SWV ITM Data Console` and `SWV Data Trace Timeline Graph`
@@ -145,5 +145,4 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
 
 We can see in real-time the different trace and console data during execution of code
   ![Debug Advanced SWO Serial_Wire_Viewer Trace Console](Debug_Advanced_SWO_Serial_Wire_Viewer_ITM_traces_console.jpg)
-
 
