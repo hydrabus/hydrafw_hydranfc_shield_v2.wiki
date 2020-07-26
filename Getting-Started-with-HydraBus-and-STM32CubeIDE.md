@@ -10,8 +10,12 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
     * Only 9x "Dupont Wire 2.54mm female to female" are required but it is always better to have more/spare ...
 
 ## 2) Connect STLINK-V3SET (Programmer/Debugger) to HydraBus v1 / HydraNFC Shield v2
+
 Connect STLINK-V3SET SWD to HydraBus v1 SWD like on picture:
   ![Connect STLINK-V3SET SWD to HydraBus v1 SWD](HydraBus_v1_HydraNFC_Shield_v2_Debug_SWD_STLINK-V3SET.jpg)
+
+Connect STLINK-V3SET SWD / SWO & USART1(TX/RX) to HydraBus v1 like on picture:
+  ![Connect STLINK-V3SET SWD/SWO/USART to HydraBus v1](HydraBus_v1_HydraNFC_Shield_v2_Debug_SWD_SWO_VCD_USART1_STLINK-V3SET.jpg)
 
 ## 3) Software requirements
 ### 3-1) Install STM32CubeIDE v1.4 or more
