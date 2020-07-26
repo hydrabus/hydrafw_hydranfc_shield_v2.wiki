@@ -7,7 +7,7 @@
   * [Windows](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/how-to-build-flash-and-use-hydrafw-on-windows)
   * [Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/how-to-build-flash-and-use-hydrafw-on-linux)
 
-# Developer Getting-Started-with-HydraBus and STM32CubeIDE/STLINK-V3SET
+# Developer Getting-Started with HydraBus and STM32CubeIDE
   * [Windows & Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE)
 
 # How to Help
