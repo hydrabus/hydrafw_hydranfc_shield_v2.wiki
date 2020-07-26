@@ -21,7 +21,7 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
 ### 3-1) Install STM32CubeIDE v1.4 or more
 * Download and install [STM32CubeIDE v1.4 or more for Linux or Windows](https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-ides/stm32cubeide.html#get-software)
   * Note1: STM32CubeIDE is free but it requires a registration on ST website to download it
-  * Note2: This "How To" has been validated with STM32CubeIDE v1.4.0
+  * Note2: All step in this page have been validated with STM32CubeIDE v1.4.0
 
 ### 3-2) Install developer tools and clone project repository
 
