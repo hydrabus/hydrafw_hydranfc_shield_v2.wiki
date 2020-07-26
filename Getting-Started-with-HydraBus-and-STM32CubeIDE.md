@@ -123,7 +123,6 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
     * A contextual menu appears, select `Debug As -> Debug Configurations...`
     ![Debug As Debug Configurations Contextual Menu](Debug_As_Debug_Configurations_ContextualMenu.jpg)
     * Debug Configuration view appears, double click on `STM32 Cortex-M C/C++ Application`
-        ![Debug As Debug Configurations Contextual Menu](Debug_As_Debug_Configurations_ContextualMenu.jpg)
         * The entry `hydrafw_hydranfc_shield_v2 Debug` is automatically created
         ![Debug hydrafw_hydranfc_shield_v2 entry](Debug_hydrafw_hydranfc_shield_v2_entry.jpg)
   * Select `Debugger` Tab and configure it like in picture
