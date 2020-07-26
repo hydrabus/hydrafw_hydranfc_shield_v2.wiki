@@ -128,7 +128,7 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
   * Select `Debugger` Tab and configure it like in picture
     * When all is configured click on `Debug` button
         ![Debug hydrafw_hydranfc_shield_v2 Debugger](Debug_hydrafw_hydranfc_shield_v2_Debugger.jpg)
-  * Debug session is started and program is stopped in start of main() code  (you can click on on `Resume (F8)`)
+  * Debug session is started and program is stopped in start of main() code  (you can click on `Resume (F8)` to resume execution of code)
         ![Debug hydrafw_hydranfc_shield_v2 start session](Debug_hydrafw_hydranfc_shield_v2.jpg)
 
 ## 8) Advanced debugging with SWO and STM32CubeIDE Serial Wire Viewer(SWV)
