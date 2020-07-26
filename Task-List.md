@@ -10,9 +10,14 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 
 ### HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
 #### Documentation / Wiki
+- [x] Wiki Getting Started with HydraBus and STM32CubeIDE (Include also advanced debugging with SWO/ITM Traces) see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE
 - [ ] Write documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
 
-#### Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
+#### MCU Debug
+- [x] Debug SWO/ITM Trace and added console UART (Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions)
+  - Pull Requests [#1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/1) & [#2](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/2)
+
+#### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
 - [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
   - Added on 12 July 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614
 - [x] Scan with options to scan tag NFC-A/B/ST25TB/V/F or ALL (NFC-A/B/V/F)
@@ -21,13 +26,13 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 - [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
 
-#### Antenna features
+#### NFC Antenna features
 - [ ] Automatic tuning of the Antenna (AAT_A(Serial Capacitance) / AAT_B(Parallel Capacitance))
 - [ ] Manual tuning of the Antenna (to be done without any tag in final environment)
 - [ ] Add parameters to measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
-#### Debug
+#### NFC Debug
 - [ ] Send direct command
 - [ ] Set Mode (NFCA/B/V/F/Custom) & Speed (Guard Time, FDT Listen, FDT Poll, tx-speed, rx-speed)
 - [ ] Analog Test and Observation (Test Output CSI/CSO)
@@ -69,5 +74,3 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 
 - [ ] Emulation Mifare Classic tag
 - [ ] BBIO_NFC_EMULATION supporting Mifare Ultra Light and Mifare Classic tags
-
-
