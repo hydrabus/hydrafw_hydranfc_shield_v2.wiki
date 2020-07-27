@@ -1,4 +1,4 @@
-Welcome to the firmware(hydrafw) dedicated to [HydraBus v1](https://hydrabus.com/hydrabus-1-0-specifications) + [HydraNFC Shield v2](https://hydrabus.com/hydranfc-shield-v2-specifications) wiki
+Welcome to the Wiki related to firmware(hydrafw for HydraNFC Shield v2) for [HydraBus v1](https://hydrabus.com/hydrabus-1-0-specifications) + [HydraNFC Shield v2](https://hydrabus.com/hydranfc-shield-v2-specifications)
 ![HydraBus_v1_HydraNFC_Shield_v2](https://hydrabus.com/wp-content/uploads/2020/07/HydraBus_v1_HydraNFC_Shield_v2.jpg)
 
 The [HydraBus+HydraNFC Shield v2(hardware)](http://hydrabus.com) with [HydraFW (firmware)](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2) are used as an open source multi-tool for anyone interested in Learning/Developping/Debugging/Hacking/Penetration Testing for basic or advanced NFC communications.
