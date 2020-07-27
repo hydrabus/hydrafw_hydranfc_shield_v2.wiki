@@ -48,7 +48,7 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] BBIO_NFC_WRITER supporting Mifare Ultra Light and Mifare Classic tags...
 
     #### NFC Reader/Writer for NFC Forum Type 1 to 5 Tags
-    For more details on NFC Forum Type 1 to 5 Tags see https://www.rfwireless-world.com/Tutorials/NFC-Type1-Tag-vs-NFC-Type2-Tag-vs-NFC-Type3-Tag-NFC-Type4-Tag-Types.html
+    For more details on NFC Forum Type 1 to 5 Tags see https://rfidcard.com/nfc-forum-tag-types/
 
     - [ ] Read / Write NFC Forum (ISO 14443A) Type 1 Tag
     - [ ] Read / Write NFC Forum (ISO 14443A) Type 2 Tag
