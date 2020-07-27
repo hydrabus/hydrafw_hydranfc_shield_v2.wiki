@@ -43,6 +43,9 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 #### NFC Reader/Writer
 - [ ] Read / Write NFC Forum (ISO 14443A) Type 1 Tag
 - [ ] Read / Write NFC Forum (ISO 14443A) Type 2 Tag
+- [ ] Read / Write NFC Forum (ISO 14443A) Type 4 Tag
+- [ ] Read / Write NFC Forum (ISO 14443A) Type 5 Tag
+For more details on NFC Forum Type 1 to 5 Tags see https://rfidcard.com/nfc-forum-tag-types
 
 - [ ] Write Vicinity (NFC-V) tag data
 - [ ] Read Vicinity (NFC-V) tag data
