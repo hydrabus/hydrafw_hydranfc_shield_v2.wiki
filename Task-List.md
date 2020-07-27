@@ -18,6 +18,7 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
   - Pull Requests [#1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/1) & [#2](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/2)
 
 #### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
+- [ ] BBIO_NFC_SCAN
 - [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
   - Added on 12 July 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614
 - [x] Scan with options to scan tag NFC-A/B/ST25TB/V/F or ALL (NFC-A/B/V/F)
@@ -27,12 +28,14 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
 
 #### NFC Antenna features
+- [ ] BBIO_NFC_ANTENNA
 - [ ] Automatic tuning of the Antenna (AAT_A(Serial Capacitance) / AAT_B(Parallel Capacitance))
 - [ ] Manual tuning of the Antenna (to be done without any tag in final environment)
 - [ ] Add parameters to measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
 #### NFC Debug
+- [ ] BBIO_NFC_DEBUG
 - [ ] Send direct command
 - [ ] Set Mode (NFCA/B/V/F/Custom) & Speed (Guard Time, FDT Listen, FDT Poll, tx-speed, rx-speed)
 - [ ] Analog Test and Observation (Test Output CSI/CSO)
@@ -41,28 +44,34 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] Special stream mode
 
 #### NFC Reader/Writer
-- [ ] Read / Write NFC Forum (ISO 14443A) Type 1 Tag
-- [ ] Read / Write NFC Forum (ISO 14443A) Type 2 Tag
-- [ ] Read / Write NFC Forum (ISO 14443A) Type 4 Tag
-- [ ] Read / Write NFC Forum (ISO 14443A) Type 5 Tag
-For more details on NFC Forum Type 1 to 5 Tags see https://rfidcard.com/nfc-forum-tag-types
+- [ ] BBIO_NFC_READER supporting Mifare Ultra Light and Mifare Classic tags...
+- [ ] BBIO_NFC_WRITER supporting Mifare Ultra Light and Mifare Classic tags...
 
-- [ ] Write Vicinity (NFC-V) tag data
-- [ ] Read Vicinity (NFC-V) tag data
+    #### NFC Reader/Writer for NFC Forum Type 1 to 5 Tags
+    For more details on NFC Forum Type 1 to 5 Tags see https://rfidcard.com/nfc-forum-tag-types
 
-- [ ] Read Mifare Ultra Light tag
-- [ ] Write Mifare Ultra Light tag
+    - [ ] Read / Write NFC Forum (ISO 14443A) Type 1 Tag
+    - [ ] Read / Write NFC Forum (ISO 14443A) Type 2 Tag
+    - [ ] Read / Write NFC Forum (ISO 14443A) Type 4 Tag
+    - [ ] Read / Write NFC Forum (ISO 14443A) Type 5 Tag
 
-- [ ] Read Mifare Classic tag
-- [ ] Write Mifare Classic tag
+    #### NFC Reader/Writer (other/non NFC Forum compliant...)
+    - [ ] Write Vicinity (NFC-V) tag data
+    - [ ] Read Vicinity (NFC-V) tag data
 
-- [ ] BBIO_NFC_READER supporting Mifare Ultra Light and Mifare Classic tags
+    - [ ] Read Mifare Ultra Light tag
+    - [ ] Write Mifare Ultra Light tag
+
+    - [ ] Read Mifare Classic tag
+    - [ ] Write Mifare Classic tag
 
 #### NFC Sniffer ISO 14443A
-- [ ] Sniffer ISO 14443A 106 kbit/s (for both side PICC / PCD)
 - [ ] BBIO_NFC_SNIFFER
+- [ ] Sniffer ISO 14443A 106 kbit/s (for both side PICC / PCD)
+
 
 #### NFC Emulation ISO 14443A
+- [ ] BBIO_NFC_EMULATION supporting Mifare Ultra Light and Mifare Classic tags
 - [ ] Emulation ISO 14443A Tag UID
 - [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data URI/Text/Image (from SD card file)
 
@@ -76,4 +85,4 @@ For more details on NFC Forum Type 1 to 5 Tags see https://rfidcard.com/nfc-foru
 ...
 
 - [ ] Emulation Mifare Classic tag
-- [ ] BBIO_NFC_EMULATION supporting Mifare Ultra Light and Mifare Classic tags
+
