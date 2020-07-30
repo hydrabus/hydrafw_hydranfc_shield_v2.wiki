@@ -32,6 +32,8 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
 
 	#### 3-2-1) For Windows
     ##### 3-2-1-1) Prerequisites for Windows
+    * Install GCC toolchain GNU_ARM_4_9_2015q3 from https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update
+      * At end of Installation Install wizard Complete choose only Add path to environment variable
     * Install git from http://msysgit.github.io
     * Install Python 3.x see https://www.python.org/downloads/windows
     *  Default Install Example: `C:\Python3\`
