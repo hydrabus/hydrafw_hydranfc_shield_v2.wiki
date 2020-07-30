@@ -17,6 +17,17 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [x] Debug SWO/ITM Trace and added console UART (Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions)
   - Pull Requests [#1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/1) & [#2](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/2)
 
+#### NFC Debug / NFC Low Level access
+- [ ] BBIO_NFC_LL
+- [ ] Write or Read a register in Space A
+- [ ] Write or Read a register in Space B
+- [ ] Send direct command
+- [ ] Set Mode (NFCA/B/V/F/Custom) & Speed (Guard Time, FDT Listen, FDT Poll, tx-speed, rx-speed)
+- [ ] Analog Test and Observation (Test Output CSI/CSO)
+- [ ] TxRxNBytes (FrameWaitingTime, Raw byte data to send in Hex format, with options CRC_TX_AUTO...)
+- [ ] Transparent mode
+- [ ] Special stream mode
+
 #### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
 - [ ] BBIO_NFC_SCAN
 - [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
@@ -33,15 +44,6 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] Manual tuning of the Antenna (to be done without any tag in final environment)
 - [ ] Add parameters to measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
-
-#### NFC Debug
-- [ ] BBIO_NFC_DEBUG
-- [ ] Send direct command
-- [ ] Set Mode (NFCA/B/V/F/Custom) & Speed (Guard Time, FDT Listen, FDT Poll, tx-speed, rx-speed)
-- [ ] Analog Test and Observation (Test Output CSI/CSO)
-- [ ] TxRxNBytes (FrameWaitingTime, Raw byte data to send in Hex format, with options CRC_TX_AUTO...)
-- [ ] Transparent mode
-- [ ] Special stream mode
 
 #### NFC Reader/Writer
 - [ ] BBIO_NFC_READER supporting Mifare Ultra Light and Mifare Classic tags...
