@@ -17,11 +17,14 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [x] Debug SWO/ITM Trace and added console UART (Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions)
   - Pull Requests [#1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/1) & [#2](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/2)
 
-### Debug/Developer mode for NFC Shield v2 with `dnfc` command
+### Debug/Developer mode for NFC Shield v2 with `dnfc` mode
 - [ ] BBIO_NFC_LL
-- [x] Init of HydraNFC Shield v2 when entering in this mode
+- [x] Add `dnfc` mode with Init of HydraNFC Shield v2 when entering in this mode
+  - Added on 1 August 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337
 - [x] Protocol configuration/information `frequency` (to change SPI frequency), `show`, `show pins`, `show registers`
+  - Added on 1 August 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337
 - [x] [SPI protocol interaction](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#protocol-interaction-syntax-description)
+  - Added on 1 August 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337
 - [ ] Write or Read a register in Space A
 - [ ] Write or Read a register in Space B
 - [ ] Send direct command
@@ -31,7 +34,7 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] Transparent mode
 - [ ] Special stream mode
 
-### User mode for NFC Shield v2 with `nfc` command
+### User mode for NFC Shield v2 with `nfc` mode
 #### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
 - [ ] BBIO_NFC_SCAN
 - [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
