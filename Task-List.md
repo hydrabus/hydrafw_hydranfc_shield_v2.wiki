@@ -8,17 +8,20 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - Waiting st25r3916 spi decoder pull request to be integrated in official libsigrokdecode https://github.com/sigrokproject/libsigrokdecode/pull/37
 - Waiting st25r3916 spi dumps pull request to be integrated in official sigrok-dumps https://github.com/sigrokproject/sigrok-dumps/pull/21
 
-### HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
-#### Documentation / Wiki
+## HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
+### Documentation / Wiki
 - [x] Wiki Getting Started with HydraBus and STM32CubeIDE (Include also advanced debugging with SWO/ITM Traces) see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE
 - [ ] Write documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
 
-#### MCU Debug
+### MCU Debug
 - [x] Debug SWO/ITM Trace and added console UART (Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions)
   - Pull Requests [#1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/1) & [#2](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/2)
 
-#### NFC Debug / NFC Low Level access
+### Debug/Developer mode for NFC Shield v2 with `dnfc` command
 - [ ] BBIO_NFC_LL
+- [x] Init of HydraNFC Shield v2 when entering in this mode
+- [x] Protocol configuration/information `frequency` (to change SPI frequency), `show`, `show pins`, `show registers`
+- [x] [SPI protocol interaction](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#protocol-interaction-syntax-description)
 - [ ] Write or Read a register in Space A
 - [ ] Write or Read a register in Space B
 - [ ] Send direct command
@@ -28,6 +31,7 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - [ ] Transparent mode
 - [ ] Special stream mode
 
+### User mode for NFC Shield v2 with `nfc` command
 #### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
 - [ ] BBIO_NFC_SCAN
 - [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
