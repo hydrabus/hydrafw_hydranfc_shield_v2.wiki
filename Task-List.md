@@ -19,12 +19,9 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 
 ### Debug/Developer mode for NFC Shield v2 with `dnfc` mode
 - [ ] BBIO_NFC_LL
-- [x] Add `dnfc` mode with Init of HydraNFC Shield v2 when entering in this mode
-  - Added on 1 August 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337
-- [x] Protocol configuration/information `frequency` (to change SPI frequency), `show`, `show pins`, `show registers`
-  - Added on 1 August 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337
-- [x] [SPI protocol interaction](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#protocol-interaction-syntax-description)
-  - Added on 1 August 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337
+- [x] Add `dnfc` mode with Init of HydraNFC Shield v2 when entering in this mode (Added on 1 August 2020 commit [f35daef](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337]))
+- [x] Protocol configuration/information `frequency` (to change SPI frequency), `show`, `show pins`, `show registers` (Added on 1 August 2020 commit [f35daef](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337]))
+- [x] [SPI protocol interaction](https://github.com/hydrabus/hydrafw/wiki/HydraFW-SPI-guide#protocol-interaction-syntax-description) (Added on 1 August 2020 commit [f35daef](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f35daef1a4609b0c22ef2a3e96a8a1efccc6a337]))
 - [ ] Write or Read a register in Space A
 - [ ] Write or Read a register in Space B
 - [ ] Send direct command
@@ -37,10 +34,12 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 ### User mode for NFC Shield v2 with `nfc` mode
 #### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
 - [ ] BBIO_NFC_SCAN
-- [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms)
-  - Added on 12 July 2020 in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614
-- [x] Scan with options to scan tag NFC-A/B/ST25TB/V/F or ALL (NFC-A/B/V/F)
-  - Added on 12 July 2020  in commit https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614
+- [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms) (Added on 12 July 2020 commit [517cd8f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614))
+- [x] Scan with options to scan tag NFC-A/B/ST25TB/V/F or ALL (NFC-A/B/V/F) (Added on 12 July 2020 commit [517cd8f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614))
+- [x] Scan Add more details (Added on 2 August 2020 commit [28a8d48](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/28a8d480702797df47e59c30db5a50254dfc00d3))
+ - NFC-A/B/V/F add tag tx/rx bitrate in kbit/s
+ - NFC-A add Tag Type
+ - NFC-A add ATQA & SAK
 - [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 - [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
