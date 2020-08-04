@@ -8,6 +8,8 @@ HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly buil
 - Waiting st25r3916 spi decoder pull request to be integrated in official libsigrokdecode https://github.com/sigrokproject/libsigrokdecode/pull/37
 - Waiting st25r3916 spi dumps pull request to be integrated in official sigrok-dumps https://github.com/sigrokproject/sigrok-dumps/pull/21
 
+Contributor/Developers are welcome if you implement a major feature in Firmware your HydraBus v1 + HydraNFC Shield v2 will be 100% refunded, for more details send an email to https://hydrabus.com/contact
+
 ## HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
 ### Documentation / Wiki
 - [x] Wiki Getting Started with HydraBus and STM32CubeIDE (Include also advanced debugging with SWO/ITM Traces) see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE
