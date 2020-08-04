@@ -27,10 +27,30 @@ Contributor/Developers are welcome if you implement a major feature in Firmware 
 - [ ] Write or Read a register in Space A
 - [ ] Write or Read a register in Space B
 - [ ] Send direct command
-- [ ] Set Mode (NFCA/B/V/F/Custom) & Speed (Guard Time, FDT Listen, FDT Poll, tx-speed, rx-speed)
+- [x] Set Mode (NFCA/B/V/F/Custom) & Speed (tx-speed, rx-speed) see command `set-nfc-mode` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0))
+```
+dnfc2> help set-nfc-mode
+Set NFC Mode and TX/RX BitRate in kbit/s
+   nfc-mode       Set NFC Mode
+        NONE=0, POLL_NFCA=1, POLL_NFCA_T1T=2, POLL_NFCB=3, POLL_B_PRIME=4, POLL_B_CTS=5, POLL_NFCF=6
+        POLL_NFCV=7, POLL_PICOPASS=8, POLL_ACTIVE_P2P=9, LISTEN_NFCA=10, LISTEN_NFCB=11=, LISTEN_NFCF=12, LISTEN_ACTIVE_P2P=13
+   nfc-mode-tx_br Set TX BitRate
+        BR_106=0, BR_212=1, BR_424=2, BR_848=3, BR_52p97=235, BR_26p48=236, BR_1p66=237, BR_KEEP=255
+   nfc-mode-rx_br Set RX BitRate
+        BR_106=0, BR_212=1, BR_424=2, BR_848=3, BR_52p97=235, BR_26p48=236, BR_1p66=237, BR_KEEP=255
+```
+   Example usage:
+```
+dnfc2> set-nfc-mode nfc-mode 1 nfc-mode-tx_br 0 nfc-mode-rx_br 0
+T_NFC_MODE = 1
+T_NFC_MODE_TX_BITRATE = 0
+T_NFC_MODE_RX_BITRATE = 0
+rfalSetMode OK
+```
+
 - [ ] Analog Test and Observation (Test Output CSI/CSO)
 - [ ] TxRxNBytes (FrameWaitingTime, Raw byte data to send in Hex format, with options CRC_TX_AUTO...)
-- [ ] Transparent mode
+- [x] Transparent mode see command `nfc-transp` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0))
 - [ ] Special stream mode
 
 ### User mode for NFC Shield v2 with `nfc` mode
