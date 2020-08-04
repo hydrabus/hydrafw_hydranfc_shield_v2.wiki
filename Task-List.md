@@ -27,9 +27,9 @@ Contributor/Developers are welcome if you implement a major feature in Firmware 
 
    Example usage for ST25R3916:
   - Write a register in Space A
-    - Set register 0x00 to value 0x00
+    - Write register 0x00 to value 0x00
       - `[0x00 0x00]`
-    - Set register 0x2C to value 0x84
+    - Write register 0x2C to value 0x84
       - `[0x2C 0x84]`
   - Read a register in Space A (Register OR 0x40)
     - Read register 0x00 in Space A
@@ -37,9 +37,9 @@ Contributor/Developers are welcome if you implement a major feature in Firmware 
     - Read register 0x2C in Space A
       - `[0x6C r]`
   - Write a register in Space B
-    - Set register 0x05 to value 0x00 in Space B
+    - Write register 0x05 to value 0x00 in Space B
       - `[0xFB 0x05 0x00]`
-    - Set register 0x33 to value 0x84 in Space B
+    - Write register 0x33 to value 0x84 in Space B
       - `[0xFB 0x33 0x84]`
   - Read a register in Space B (Register OR 0x40)
     - Read register 0x05 in Space B
@@ -50,9 +50,9 @@ Contributor/Developers are welcome if you implement a major feature in Firmware 
     - Set Default (Puts the ST25R3916 into power-up state)
       - `[0xC0]`
   - Analog Test and Observation Register 1 (Test Output CSI/CSO)
-    - Set Analog Test and Observation Register 1 to 0x05 => Pin CSI = Tag demodulator analog / Pin CSO = Tag demodulator OOK digital out
+    - Write Analog Test and Observation Register 1 to value 0x05 => Pin CSI = Tag demodulator analog / Pin CSO = Tag demodulator OOK digital out
       - `[0xFC 0x01 0x05]`
-    - Get Analog Test and Observation Register 1 (Register OR 0x40)
+    - Read Analog Test and Observation Register 1 (Register OR 0x40)
       - `[0xFC 0x41 r]`
 - [x] Set Mode (NFCA/B/V/F/Custom) & Speed (tx-speed, rx-speed) see command `set-nfc-mode` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0))
   ```
