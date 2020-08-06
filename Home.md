@@ -20,6 +20,12 @@ The [HydraBus+HydraNFC Shield v2(hardware)](http://hydrabus.com) with [HydraFW (
 ### Developer Getting-Started-with-HydraBus and STM32CubeIDE/STLINK-V3SET
   * [Windows & Linux](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE)
 
+### HydraNFC Shield v2 st25r3916 NFC chipset spi decoder/dumps for sigrok/PulseView
+HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseView nigthly builds](https://sigrok.org/wiki/Downloads)
+* st25r39xx Decoder available in official sigrokproject repository see https://github.com/sigrokproject/libsigrokdecode/tree/master/decoders/st25r39xx_spi
+* st25r39xx Dumps available in official sigrokproject repository see https://github.com/sigrokproject/sigrok-dumps/tree/master/nfc/st25r39xx
+* See also original repository https://github.com/hydrabus/st25r3916_decoder_dumps_sigrok
+
 ### How to Help
   * [Task List](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Task-List)
   * [Coding style](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/blob/master/CODING_STYLE.md)
