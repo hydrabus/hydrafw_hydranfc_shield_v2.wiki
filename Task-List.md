@@ -3,12 +3,13 @@ The first place to look for open tasks that you can help with is the [Issues Lis
 The following list will be removed once everything is moved to the Issues List, completed, or obsolete. If you are interested in helping with any of these tasks(or other tasks...).
 Try IRC first (freenode channel [#hydrabus](http://webchat.freenode.net/?channels=hydrabus) and contact bvernoux), then email(https://hydrabus.com/contact).
 
-HydraNFC Shield v2 st25r3916 spi decoder/dumps for sigrok/PulseView nightly build (tested with Nightly build from 11 July 2020)
-- https://github.com/hydrabus/st25r3916_decoder_dumps_sigrok
-- Waiting st25r3916 spi decoder pull request to be integrated in official libsigrokdecode https://github.com/sigrokproject/libsigrokdecode/pull/37
-- Waiting st25r3916 spi dumps pull request to be integrated in official sigrok-dumps https://github.com/sigrokproject/sigrok-dumps/pull/21
-
 Contributor/Developers are welcome if you implement a major feature in Firmware your HydraBus v1 + HydraNFC Shield v2 will be 100% refunded, for more details send an email to https://hydrabus.com/contact
+
+## HydraNFC Shield v2 st25r3916 NFC chipset spi decoder/dumps for sigrok/PulseView
+HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseView nigthly builds](https://sigrok.org/wiki/Downloads)
+* st25r39xx Decoder available in official sigrokproject repository see https://github.com/sigrokproject/libsigrokdecode/tree/master/decoders/st25r39xx_spi
+* st25r39xx Dumps available in official sigrokproject repository see https://github.com/sigrokproject/sigrok-dumps/tree/master/nfc/st25r39xx
+* See also original repository https://github.com/hydrabus/st25r3916_decoder_dumps_sigrok
 
 ## HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
 ### Documentation / Wiki
