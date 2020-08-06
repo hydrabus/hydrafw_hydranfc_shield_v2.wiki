@@ -90,7 +90,6 @@ Contributor/Developers are welcome if you implement a major feature in Firmware 
  - NFC-A add ATQA & SAK
 - [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
-- [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
 
 #### NFC Antenna features
 - [ ] BBIO_NFC_ANTENNA
@@ -100,7 +99,9 @@ Contributor/Developers are welcome if you implement a major feature in Firmware 
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
 #### NFC Reader/Writer
+- [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
 - [ ] BBIO_NFC_READER supporting Mifare Ultra Light and Mifare Classic tags...
+- [ ] BBIO_NFC_WRITER supporting different technology NFC-A/B/V/F
 - [ ] BBIO_NFC_WRITER supporting Mifare Ultra Light and Mifare Classic tags...
 
     #### NFC Reader/Writer for NFC Forum Type 1 to 5 Tags
