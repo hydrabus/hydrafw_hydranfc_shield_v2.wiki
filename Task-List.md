@@ -131,7 +131,10 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 #### NFC Emulation ISO 14443A
 - [ ] BBIO_NFC_EMULATION supporting Mifare Ultra Light and Mifare Classic tags
 - [x] Emulation ISO 14443A Tag UID (To be tested)(Added on 13 August 2020 commit [430b22f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/430b22fbca3c0b4a0bcfa375cf1e0620014fa280))
-- [x] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data URI (Added on 13 August 2020 commit [430b22f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/430b22fbca3c0b4a0bcfa375cf1e0620014fa280))
+- [x] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), SAK(configurable), NDEF with Data URI (Added on 13 August 2020 commit [430b22f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/430b22fbca3c0b4a0bcfa375cf1e0620014fa280))
+   - Example usage:
+      - `ce uid 01020304 sak 20 uri "hydrabus.com"`
+      - `emul-t4t uri`
 - [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data Text/Image (from SD card file)
 
 - [ ] Emulation Mifare Ultra Light tag
