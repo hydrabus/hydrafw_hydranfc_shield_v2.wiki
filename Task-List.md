@@ -101,6 +101,7 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 
 #### NFC Reader/Writer
 - [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
+  - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/issues/5
 - [ ] BBIO_NFC_READER supporting Mifare Ultra Light and Mifare Classic tags...
 - [ ] BBIO_NFC_WRITER supporting different technology NFC-A/B/V/F
 - [ ] BBIO_NFC_WRITER supporting Mifare Ultra Light and Mifare Classic tags...
