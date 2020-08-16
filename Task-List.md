@@ -14,7 +14,8 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 ## HydraFW v0.2 for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
 ### Documentation / Wiki
 - [x] Wiki Getting Started with HydraBus and STM32CubeIDE (Include also advanced debugging with SWO/ITM Traces) see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/Getting-Started-with-HydraBus-and-STM32CubeIDE
-- [ ] Write documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
+- [ ] Write full documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
+  - To be completed
 
 ### MCU Debug
 - [x] Debug SWO/ITM Trace and added console UART (Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions)
