@@ -56,7 +56,7 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
       - `[0xFC 0x01 0x05]`
     - Read Analog Test and Observation Register 1 (Register OR 0x40)
       - `[0xFC 0x41 r]`
-- [x] Set Mode (NFCA/B/V/F/Custom) & Speed (tx-speed, rx-speed) see command `set-nfc-mode` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0))
+- [x] Set Mode (NFCA/B/V/F/Custom) & Speed (tx-speed, rx-speed) see command `set-nfc-mode` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0) & commit [118057c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/118057c660fab054097ecee63d62d1d0d2383e6b))
   ```
   dnfc2> help set-nfc-mode
   Set NFC Mode and TX/RX BitRate in kbit/s
