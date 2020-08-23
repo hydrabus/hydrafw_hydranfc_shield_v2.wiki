@@ -81,10 +81,10 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
   nfc-mode-rx_br = 0
   ```
 
-- [x] RF field off/on, Send bytes (Raw byte data to send in Hex format, with options CRC_TX_AUTO...) (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239))
+- [x] RF field off/on, Send bytes (Raw byte data to send in Hex format, with options CRC_TX_AUTO...) (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239) & commit [a094a52](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/a094a52b84f702a849e21704863e0e368d4daea0))
   - `rf-off-on` Set RF field off/on
   - `send` Send bytes according to the selected mode
-  - `send_auto` Send bytes according to the selected mode and add the two-byte
+  - `send-auto` Send bytes according to the selected mode and add the two-byte
 
   Example usage:
   ```
@@ -98,7 +98,7 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
   04 00
   dnfc2> send 9320
   B9 CC 13 71 17 
-  dnfc2> send_auto 9370B9CC137117      
+  dnfc2> send-auto 9370B9CC137117      
   20 
   ```
 
