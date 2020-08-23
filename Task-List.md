@@ -134,8 +134,6 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
   > D0 01 
   < D0 
   ISO 14443-A card detected.
-  NFCv2> 00A4040002AABB00
-  Invalid command.
   NFCv2> send 00A4040002AABB00
   > 0A 00 00 A4 04 00 02 AA BB 00 
   < 0A 00 67 00 
@@ -180,7 +178,6 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 #### NFC Sniffer ISO 14443A
 - [ ] BBIO_NFC_SNIFFER
 - [ ] Sniffer ISO 14443A 106 kbit/s (for both side PICC / PCD)
-
 
 #### NFC Emulation ISO 14443A
 - [ ] BBIO_NFC_EMULATION supporting Mifare Ultra Light and Mifare Classic tags
