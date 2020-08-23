@@ -115,9 +115,9 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
  - NFC-A add Tag Type
  - NFC-A add ATQA & SAK
 
-- [x] Connect, Send data (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239))
+- [x] Connect, Send APDU data (for  (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239) & commit [e54dece](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/e54dececec9c16b1c9598100a43eb2a8d4d2ea15))
   - `connect` Connect to a smartcard (ISO 14443 A & B)
-  - `send` Send data to a card intialiazed with the connect command. If a ISO 14443 A & B card is selected, data must be an APDU
+  - `send` Send APDU data to a card initialized with the connect command (only ISO 14443 A & B tags)
 
   Example usage:
   ```
