@@ -153,9 +153,9 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 #### NFC Reader/Writer
 - [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
   - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/issues/5
-- [ ] BBIO_NFC_READER supporting Mifare Ultra Light and Mifare Classic tags...
+- [ ] BBIO_NFC_READER supporting different non standard tags ...
 - [ ] BBIO_NFC_WRITER supporting different technology NFC-A/B/V/F
-- [ ] BBIO_NFC_WRITER supporting Mifare Ultra Light and Mifare Classic tags...
+- [ ] BBIO_NFC_WRITER supporting different non standard tags ...
 
     #### NFC Reader/Writer for NFC Forum Type 1 to 5 Tags
     For more details on NFC Forum Type 1 to 5 Tags see https://rfidcard.com/nfc-forum-tag-types/
@@ -169,18 +169,24 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
     - [ ] Write Vicinity (NFC-V) tag data
     - [ ] Read Vicinity (NFC-V) tag data
 
-    - [ ] Read Mifare Ultra Light tag
-    - [ ] Write Mifare Ultra Light tag
+    - [ ] Read MIFARE Ultra Light tag
+    - [ ] Write MIFARE Ultra Light tag
 
-    - [ ] Read Mifare Classic tag
-    - [ ] Write Mifare Classic tag
+    - [ ] Read MIFARE DESFire EV1 tag
+    - [ ] Write MIFARE DESFire EV1 tag
+
+    - [ ] Read MIFARE DESFire EV2 tag
+    - [ ] Write MIFARE DESFire EV2 tag
+
+    - [ ] Read MIFARE Classic tag
+    - [ ] Write MIFARE Classic tag
 
 #### NFC Sniffer ISO 14443A
 - [ ] BBIO_NFC_SNIFFER
 - [ ] Sniffer ISO 14443A 106 kbit/s (for both side PICC / PCD)
 
 #### NFC Emulation ISO 14443A
-- [ ] BBIO_NFC_EMULATION supporting Mifare Ultra Light and Mifare Classic tags
+- [ ] BBIO_NFC_EMULATION supporting different emulation
 - [x] Emulation ISO 14443A Tag UID (Added on 13 August 2020 commit [430b22f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/430b22fbca3c0b4a0bcfa375cf1e0620014fa280))
    - Example usage for 4 bytes UID:
       - `ce uid 01020304 sak 20`
@@ -197,14 +203,15 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
       - `emul-t4t uri`
 - [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data Text/Image (from SD card file)
 
-- [ ] Emulation Mifare Ultra Light tag
-- [ ] Clone Mifare Ultra Light tag 
+- [ ] Emulation MIFARE Ultra Light tag
+- [ ] Clone MIFARE Ultra Light tag 
   - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
-    - [ ] Read Mifare Ultra Light card then Emulate it 
-    - [ ] Add optional `filename` to save Mifare Ultra Light tag data read (64bytes raw data of the Tag) to microSD
+    - [ ] Read MIFARE Ultra Light card then Emulate it 
+    - [ ] Add optional `filename` to save MIFARE Ultra Light tag data read (64bytes raw data of the Tag) to microSD
 
 - [ ] Emulation Vicinity (NFC-V) tag
 ...
-
-- [ ] Emulation Mifare Classic tag
+- [ ] Emulation MIFARE DESfire EV1 tag
+- [ ] Emulation MIFARE DESfire EV2 tag
+- [ ] Emulation MIFARE Classic tag
 
