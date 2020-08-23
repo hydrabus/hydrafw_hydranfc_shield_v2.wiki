@@ -61,23 +61,47 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
   dnfc2> help set-nfc-mode
   Set NFC Mode and TX/RX BitRate in kbit/s
      nfc-mode       Set NFC Mode
-          NONE=0, POLL_NFCA=1, POLL_NFCA_T1T=2, POLL_NFCB=3, POLL_B_PRIME=4, POLL_B_CTS=5, POLL_NFCF=6
-          POLL_NFCV=7, POLL_PICOPASS=8, POLL_ACTIVE_P2P=9, LISTEN_NFCA=10, LISTEN_NFCB=11=, LISTEN_NFCF=12, LISTEN_ACTIVE_P2P=13
+          POLL_NFCA=1, POLL_NFCA_T1T=2, POLL_NFCB=3, POLL_B_PRIME=4, POLL_B_CTS=5, POLL_NFCF=6, POLL_NFCV=7
+          POLL_PICOPASS=8, POLL_ACTIVE_P2P=9, LISTEN_NFCA=10, LISTEN_NFCB=11=, LISTEN_NFCF=12, LISTEN_ACTIVE_P2P=13
      nfc-mode-tx_br Set TX BitRate
-          BR_106=0, BR_212=1, BR_424=2, BR_848=3, BR_52p97=235, BR_26p48=236, BR_1p66=237, BR_KEEP=255
+          BR_106=0, BR_212=1, BR_424=2, BR_848=3, BR_52p97=235, BR_26p48=236, BR_1p66=237
      nfc-mode-rx_br Set RX BitRate
-          BR_106=0, BR_212=1, BR_424=2, BR_848=3, BR_52p97=235, BR_26p48=236, BR_1p66=237, BR_KEEP=255
+          BR_106=0, BR_212=1, BR_424=2, BR_848=3, BR_52p97=235, BR_26p48=236, BR_1p66=237
   ```
-     Example usage:
+  Example usage:
   ```
   dnfc2> set-nfc-mode nfc-mode 1 nfc-mode-tx_br 0 nfc-mode-rx_br 0
-  T_NFC_MODE = 1
-  T_NFC_MODE_TX_BITRATE = 0
-  T_NFC_MODE_RX_BITRATE = 0
+  nfc-mode = 1
+  nfc-mode-tx_br = 0
+  nfc-mode-rx_br = 0
   rfalSetMode OK
+  dnfc2> get-nfc-mode
+  nfc-mode = 1
+  nfc-mode-tx_br = 0
+  nfc-mode-rx_br = 0
   ```
 
-- [ ] TxRxNBytes (FrameWaitingTime, Raw byte data to send in Hex format, with options CRC_TX_AUTO...)
+- [x] RF field off/on, Send bytes (Raw byte data to send in Hex format, with options CRC_TX_AUTO...) (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239))
+  - `rf-off-on` Set RF field off/on
+  - `send` Send bytes according to the selected mode
+  - `send_auto` Send bytes according to the selected mode and add the two-byte
+
+  Example usage:
+  ```
+  dnfc2> set-nfc-mode nfc-mode 1
+  nfc-mode = 1
+  nfc-mode-tx_br = 0
+  nfc-mode-rx_br = 0
+  rfalSetMode OK
+  dnfc2> rf-off-on
+  dnfc2> reqa
+  04 00
+  dnfc2> send 9320
+  B9 CC 13 71 17 
+  dnfc2> send_auto 9370B9CC137117      
+  20 
+  ```
+
 - [x] Transparent mode see command `nfc-transp` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0))
 - [ ] Special stream mode
 
@@ -90,6 +114,34 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
  - NFC-A/B/V/F add tag tx/rx bitrate in kbit/s
  - NFC-A add Tag Type
  - NFC-A add ATQA & SAK
+
+- [x] Connect, Send data (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239))
+  - `connect` Connect to a smartcard (ISO 14443 A & B)
+  - `send` Send data to a card intialiazed with the connect command. If a ISO 14443 A & B card is selected, data must be an APDU
+
+  Example usage:
+  ```
+  > nfc
+  NFCv2> connect
+  > 26
+  < 04 00 
+  > 93 20 
+  < B9 CC 13 71 17 
+  > 93 70 B9 CC 13 71 17 
+  < 20 
+  > E0 00 
+  < 0A 78 80 82 02 20 63 CB A3 A0 
+  > D0 01 
+  < D0 
+  ISO 14443-A card detected.
+  NFCv2> 00A4040002AABB00
+  Invalid command.
+  NFCv2> send 00A4040002AABB00
+  > 0A 00 00 A4 04 00 02 AA BB 00 
+  < 0A 00 67 00 
+  67 00 
+  ```
+
 - [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
