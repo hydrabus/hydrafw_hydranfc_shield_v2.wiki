@@ -38,9 +38,9 @@ _Note: If you have error to update the firmware, change USB port or try with an 
 #### 6) Disconnect MicroUsb cable from HydraBus (disconnect also jumper wire "BOOT0 to 3V3" and "BOOT1 to GND" if they was previously connected)
 #### 7) Reconnect MicroUsb cable on USB1 or USB2(both port are supported), Now hydrafw is started (ULED shall blink)
 
-## Important: **Since firmware commit [550cc50](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/550cc500240e35e950cd5f7fcf559f033a56bce7) Windows 10 and 8 automatically use the standard usbser.sys USB driver, so no any driver shall be manually installed for more details see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/550cc500240e35e950cd5f7fcf559f033a56bce7**
+## Important: **Since firmware commit [550cc50](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/550cc500240e35e950cd5f7fcf559f033a56bce7) Windows 8.1 and 10 automatically use the standard usbser.sys USB driver, so no any driver shall be manually installed for more details see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/550cc500240e35e950cd5f7fcf559f033a56bce7**
 
- When hydrafw is running and connected on a Windows XP, Vista, 7, 8, 10, 
+ When hydrafw is running and connected on a Windows XP, Vista, 7, 8 
  you need to install HydraBus Virtual COM Port Driver (only the first time) from: 
  [https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/tree/master/utils/windows_usb_driver](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/tree/master/utils/windows_usb_driver)
 * Also depending on Windows system especially windows 8 or more it is required to disable signed driver else install of USB CDC driver is impossible.
