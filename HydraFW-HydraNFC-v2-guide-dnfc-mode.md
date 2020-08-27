@@ -38,7 +38,30 @@ dnfc2>
 ```
 
 # Debug/Developer mode for NFC Shield v2 with `dnfc` mode using `nfc-mode` and doing "manual" anti-collision on NFC-A
-  Example usage:
+  Help on set-nfc-mode
+  ```
+  dnfc2> help set-nfc-mode
+  Set NFC Mode and TX/RX BitRate in kbit/s
+     nfc-mode       Set NFC Mode
+          POLL_NFCA=1, POLL_NFCA_T1T=2, POLL_NFCB=3, POLL_B_PRIME=4, POLL_B_CTS=5, POLL_NFCF=6, POLL_NFCV=7
+          POLL_PICOPASS=8, POLL_ACTIVE_P2P=9, LISTEN_NFCA=10, LISTEN_NFCB=11=, LISTEN_NFCF=12, LISTEN_ACTIVE_P2P=13
+     nfc-mode-tx_br Set TX BitRate
+          BR_106=0, BR_212=1, BR_424=2, BR_848=3, BR_52p97=235, BR_26p48=236, BR_1p66=237
+     nfc-mode-rx_br Set RX BitRate
+          BR_106=0, BR_212=1, BR_424=2, BR_848=3, BR_52p97=235, BR_26p48=236, BR_1p66=237
+
+  dnfc2> set-nfc-mode nfc-mode 1 nfc-mode-tx_br 0 nfc-mode-rx_br 0
+  nfc-mode = 1
+  nfc-mode-tx_br = 0
+  nfc-mode-rx_br = 0
+  rfalSetMode OK
+  dnfc2> get-nfc-mode
+  nfc-mode = 1
+  nfc-mode-tx_br = 0
+  nfc-mode-rx_br = 0
+  ```
+
+  Example usage of nfc-mode with basic anti-collision on NFC-A:
   ```
   >dnfc
   dnfc2> set-nfc-mode nfc-mode 1
