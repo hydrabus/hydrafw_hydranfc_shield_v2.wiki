@@ -113,3 +113,7 @@ dnfc2>
       - `[0xFC 0x01 0x05]`
     - Read Analog Test and Observation Register 1 (Register OR 0x40)
       - `[0xFC 0x41 r]`
+
+For more details on ST25R3916 see:
+* ST25R3916 Main page https://www.st.com/en/nfc/st25r3916.html
+* ST25R3916 Datasheet https://www.st.com/resource/en/datasheet/st25r3916.pdf
