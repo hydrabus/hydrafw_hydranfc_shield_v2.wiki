@@ -117,3 +117,8 @@ dnfc2>
 For more details on ST25R3916 see:
 * ST25R3916 Main page https://www.st.com/en/nfc/st25r3916.html
 * ST25R3916 Datasheet https://www.st.com/resource/en/datasheet/st25r3916.pdf
+* HydraNFC Shield v2 st25r3916 NFC chipset spi decoder/dumps for sigrok/PulseView
+  HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseView nigthly builds](https://sigrok.org/wiki/Downloads)
+  * st25r39xx Decoder available in official sigrokproject repository see https://github.com/sigrokproject/libsigrokdecode/tree/master/decoders/st25r39xx_spi
+  * st25r39xx Dumps available in official sigrokproject repository see https://github.com/sigrokproject/sigrok-dumps/tree/master/nfc/st25r39xx
+  * See also original repository https://github.com/hydrabus/st25r3916_decoder_dumps_sigrok
