@@ -18,7 +18,8 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
   - To be completed
 
 ### MCU Debug
-- [x] Debug SWO/ITM Trace and added console UART (Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions)
+- [x] Debug SWO/ITM Trace and added console UART
+  - Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions
   - Pull Requests [#1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/1) & [#2](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/2)
 
 ### Debug/Developer mode for NFC Shield v2 with `dnfc` mode
@@ -33,6 +34,7 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
    - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide-dnfc-mode for more details/examples
 
 - [x] RF field off/on, Send bytes (Raw byte data to send in Hex format, with options CRC_TX_AUTO...) (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239) & commit [a094a52](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/a094a52b84f702a849e21704863e0e368d4daea0))
+   - Thanks [gvinet](https://github.com/gvinet) for the pull request/contributions
    - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide-dnfc-mode for more details/examples
 
 - [x] Transparent mode see command `nfc-transp` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0))
@@ -43,35 +45,18 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
 - [ ] BBIO_NFC_SCAN
 - [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms) (Added on 12 July 2020 commit [517cd8f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614))
 - [x] Scan with options to scan tag NFC-A/B/ST25TB/V/F or ALL (NFC-A/B/V/F) (Added on 12 July 2020 commit [517cd8f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614))
-- [x] Scan Add more details (Added on 2 August 2020 commit [28a8d48](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/28a8d480702797df47e59c30db5a50254dfc00d3))
+- [x] Scan add more details (Added on 2 August 2020 commit [28a8d48](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/28a8d480702797df47e59c30db5a50254dfc00d3))
  - NFC-A/B/V/F add tag tx/rx bitrate in kbit/s
  - NFC-A add Tag Type
  - NFC-A add ATQA & SAK
+- [ ]  Scan add ATS details on tag supporting it
+- [ ]  Scan return raw data of tags like NXP MIFARE Ultra Light tag
 
 - [x] Connect, Send APDU data (for  (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239) & commit [e54dece](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/e54dececec9c16b1c9598100a43eb2a8d4d2ea15))
+  - Thanks [gvinet](https://github.com/gvinet) for the pull request/contributions 
   - `connect` Connect to a smartcard (ISO 14443 A & B)
   - `send` Send APDU data to a card initialized with the connect command (only ISO 14443 A & B tags)
-
-  Example usage:
-  ```
-  > nfc
-  NFCv2> connect
-  > 26
-  < 04 00 
-  > 93 20 
-  < B9 CC 13 71 17 
-  > 93 70 B9 CC 13 71 17 
-  < 20 
-  > E0 00 
-  < 0A 78 80 82 02 20 63 CB A3 A0 
-  > D0 01 
-  < D0 
-  ISO 14443-A card detected.
-  NFCv2> send 00A4040002AABB00
-  > 0A 00 00 A4 04 00 02 AA BB 00 
-  < 0A 00 67 00 
-  67 00 
-  ```
+  - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide for more details/examples
 
 - [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
@@ -84,11 +69,12 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
 #### NFC Reader/Writer
-- [ ] BBIO_NFC_READER supporting different technology NFC-A/B/V/F
+- [x] BBIO_NFC_READER supporting different technology NFC-A/B/V (Added on 15 August 2020 commit See commit [7ddfa04](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/7ddfa04c92705aa2229dc46351a828d1703788fa) and commit [7f88198](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/7f88198edc4620c9ccccfb4e529ad342185773f0))
+  - Thanks [gvinet](https://github.com/gvinet) for the pull request/contributions 
   - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/issues/5
+
+- [ ] BBIO_NFC_READER supporting NFC-F (FeliCa) 
 - [ ] BBIO_NFC_READER supporting different non standard tags ...
-- [ ] BBIO_NFC_WRITER supporting different technology NFC-A/B/V/F
-- [ ] BBIO_NFC_WRITER supporting different non standard tags ...
 
     #### NFC Reader/Writer for NFC Forum Type 1 to 5 Tags
     For more details on NFC Forum Type 1 to 5 Tags see https://rfidcard.com/nfc-forum-tag-types/
@@ -121,20 +107,12 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
 #### NFC Emulation ISO 14443A
 - [ ] BBIO_NFC_EMULATION supporting different emulation
 - [x] Emulation ISO 14443A Tag UID (Added on 13 August 2020 commit [430b22f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/430b22fbca3c0b4a0bcfa375cf1e0620014fa280))
-   - Example usage for 4 bytes UID:
-      - `ce uid 01020304 sak 20`
-      - `emul-3a`
-   - Example usage for 7 bytes UID:
-      - `ce uid 01020304050607 sak 20`
-      - `emul-3a`
+   - Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions
+   - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide for more details/examples
+
 - [x] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), SAK(configurable), NDEF with Data URI (Added on 13 August 2020 commit [430b22f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/430b22fbca3c0b4a0bcfa375cf1e0620014fa280))
-   - Example usage 4 bytes UID:
-      - `ce uid 01020304 sak 20 uri "hydrabus.com"`
-      - `emul-t4t uri`
-   - Example usage 7 bytes UID:
-      - `ce uid 01020304050607 sak 20 uri "hydrabus.com"`
-      - `emul-t4t uri`
-- [ ] Emulation ISO 14443A Tag (UID 4 or 7 Bytes), ATQA & SAK(configurable), NDEF with Data Text/Image (from SD card file)
+   - Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions
+   - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide for more details/examples
 
 - [ ] Emulation MIFARE Ultra Light tag
 - [ ] Clone MIFARE Ultra Light tag 
@@ -146,5 +124,6 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
 ...
 - [ ] Emulation MIFARE DESfire EV1 tag
 - [ ] Emulation MIFARE DESfire EV2 tag
+- [ ] Emulation MIFARE DESfire EV3 tag
 - [ ] Emulation MIFARE Classic tag
 
