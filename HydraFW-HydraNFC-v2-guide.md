@@ -49,4 +49,47 @@ Scan selected technology (NFC-A/B/V/F...)
    exit           Exit NFC mode
 ```
 
-Work In Progress todo add SD, Show & Card Emulation details ...
+# Connect, Send APDU data
+  - `connect` Connect to a smartcard (ISO 14443 A & B)
+  - `send` Send APDU data to a card initialized with the connect command (only ISO 14443 A & B tags)
+ Example usage:
+  ```
+  > nfc
+  NFCv2> connect
+  > 26
+  < 04 00 
+  > 93 20 
+  < B9 CC 13 71 17 
+  > 93 70 B9 CC 13 71 17 
+  < 20 
+  > E0 00 
+  < 0A 78 80 82 02 20 63 CB A3 A0 
+  > D0 01 
+  < D0 
+  ISO 14443-A card detected.
+  NFCv2> send 00A4040002AABB00
+  > 0A 00 00 A4 04 00 02 AA BB 00 
+  < 0A 00 67 00 
+  67 00 
+  ```
+
+# NFC Emulation ISO 14443A
+
+## Emulation ISO 14443A Tag UID
+   - Example usage for 4 bytes UID:
+      - `ce uid 01020304 sak 20`
+      - `emul-3a`
+   - Example usage for 7 bytes UID:
+      - `ce uid 01020304050607 sak 20`
+      - `emul-3a`
+
+## Emulation ISO 14443A Tag (UID 4 or 7 Bytes), SAK(configurable), NDEF with Data URI
+   - Example usage 4 bytes UID:
+      - `ce uid 01020304 sak 20 uri "hydrabus.com"`
+      - `emul-t4t uri`
+   - Example usage 7 bytes UID:
+      - `ce uid 01020304050607 sak 20 uri "hydrabus.com"`
+      - `emul-t4t uri`
+
+# Work In Progress todo
+Add SD, Show, more details ...
