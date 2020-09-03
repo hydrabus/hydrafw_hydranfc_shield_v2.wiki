@@ -24,26 +24,16 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
   * Note2: All steps in this page have been validated with STM32CubeIDE v1.4.0 and using firmware https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/4638274402310b327aa2df5df8ccb05e2bc68964
 
 ### 3-2) Install developer tools and clone project repository
-
-* Official compiler for hydrafw [v0.8beta release](https://github.com/hydrabus/hydrafw/tree/v0.8-beta) is [GCC ARM 4.9 2015q3(GNU_ARM_4_9_2015q3)](https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update)
-* WARNING: GCC ARM 4.8.x & [GCC ARM 5.0/5-2016-q1](https://bugs.launchpad.net/gcc-arm-embedded/+bug/1570613) shall be avoided as they crash during link of chibios ...
-  * This issue shall be fixed with https://launchpad.net/gcc-arm-embedded/+milestone/8-2018-q4-major or more to be confirmed
-* Since [8600bd92a5ed083174e0867355f65a743dcfb9df](https://github.com/hydrabus/hydrafw/commit/8600bd92a5ed083174e0867355f65a743dcfb9df), it is possible to use GCC 8.1 and newer to compile hydrafw
-
-	#### 3-2-1) For Windows
+#### 3-2-1) For Windows
     ##### 3-2-1-1) Prerequisites for Windows
-    * Install GCC toolchain GNU_ARM_4_9_2015q3 from https://launchpad.net/gcc-arm-embedded/+milestone/4.9-2015-q3-update
-      * At end of Installation Install wizard Complete choose only Add path to environment variable
     * Install git from http://msysgit.github.io
     * Install Python 3.x see https://www.python.org/downloads/windows
     *  Default Install Example: `C:\Python3\`
     *  Add in environment variable `PATH` the path to Default Install: `C:\Python3\`
     * Open a Command Prompt window (`cmd.exe`) and type following commands:
     ```
-    git clone https://github.com/hydrabus/hydrafw_hydranfc_shield_v2.git hydrafw_hydranfc_shield_v2
+    git clone https://github.com/hydrabus/hydrafw_hydranfc_shield_v2.git hydrafw_hydranfc_shield_v2 --recursive
     cd hydrafw_hydranfc_shield_v2/
-    git submodule init
-    git submodule update
     cd ./scripts
     python get-pip.py
     python -m pip install GitPython --upgrade
@@ -57,19 +47,13 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
     set https_proxy=https://proxy.myproxy.com
     ```
 
-	#### 3-2-1) For Linux
+#### 3-2-1) For Linux
     ##### 3-2-1-1) Prerequisites for Linux
     ```
     cd ~
     sudo apt-get install git dfu-util python putty
-    wget https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update/+download/gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
-    tar xjf gcc-arm-none-eabi-4_9-2015q3-20150921-linux.tar.bz2
-    echo 'PATH=$PATH:~/gcc-arm-none-eabi-4_9-2015q3/bin' >> ~/.bashrc
-    source ~/.bashrc
-    git clone https://github.com/hydrabus/hydrafw_hydranfc_shield_v2.git hydrafw_hydranfc_shield_v2
+    git clone https://github.com/hydrabus/hydrafw_hydranfc_shield_v2.git hydrafw_hydranfc_shield_v2 --recursive
     cd ~/hydrafw_hydranfc_shield_v2
-    git submodule init
-    git submodule update
     cd ./scripts
     sudo python get-pip.py
     sudo python -m pip install GitPython --upgrade
@@ -147,4 +131,3 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
 
 We can see in real-time the different trace and console data during execution of code
   ![Debug Advanced SWO Serial_Wire_Viewer Trace Console](Debug_Advanced_SWO_Serial_Wire_Viewer_ITM_traces_console.jpg)
-
