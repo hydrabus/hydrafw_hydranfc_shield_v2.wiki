@@ -24,54 +24,63 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
   * Note2: All steps in this page have been validated with STM32CubeIDE v1.4.0 and using firmware https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/4638274402310b327aa2df5df8ccb05e2bc68964
 
 ### 3-2) Install developer tools and clone project repository
+
 #### 3-2-1) For Windows
- ##### 3-2-1-1) Prerequisites for Windows
-    * Install git from http://msysgit.github.io
-    * Install Python 3.x see https://www.python.org/downloads/windows
-    *  Default Install Example: `C:\Python3\`
-    *  Add in environment variable `PATH` the path to Default Install: `C:\Python3\`
-    * Open a Command Prompt window (`cmd.exe`) and type following commands:
-    ```
-    git clone https://github.com/hydrabus/hydrafw_hydranfc_shield_v2.git hydrafw_hydranfc_shield_v2 --recursive
-    cd hydrafw_hydranfc_shield_v2/
-    cd ./scripts
-    python get-pip.py
-    python -m pip install GitPython --upgrade
-    python -m pip install intelhex --upgrade
-    ```
-    ```
-    Note: 
-    For get-pip.py if you need a proxy for internet access set following variables before to launch
-    python get-pip.py:
-    set http_proxy=http://proxy.myproxy.com
-    set https_proxy=https://proxy.myproxy.com
-    ```
+
+##### 3-2-1-1) Prerequisites for Windows
+
+ * Install git from http://msysgit.github.io
+ * Install Python 3.x see https://www.python.org/downloads/windows 
+ *  Default Install Example: `C:\Python3\`
+ *  Add in environment variable `PATH` the path to Default Install: `C:\Python3\`
+ * Open a Command Prompt window (`cmd.exe`) and type following commands:
+
+
+```
+git clone https://github.com/hydrabus/hydrafw_hydranfc_shield_v2.git hydrafw_hydranfc_shield_v2 --recursive
+cd hydrafw_hydranfc_shield_v2/
+cd ./scripts
+python get-pip.py
+python -m pip install GitPython --upgrade
+python -m pip install intelhex --upgrade
+```
+
+Note: 
+For get-pip.py if you need a proxy for internet access set following variables before to launch
+python get-pip.py:
+```
+set http_proxy=http://proxy.myproxy.com
+set https_proxy=https://proxy.myproxy.com
+```
 
 #### 3-2-1) For Linux
- ##### 3-2-1-1) Prerequisites for Linux
-    ```
-    cd ~
-    sudo apt-get install git dfu-util python putty
-    git clone https://github.com/hydrabus/hydrafw_hydranfc_shield_v2.git hydrafw_hydranfc_shield_v2 --recursive
-    cd ~/hydrafw_hydranfc_shield_v2
-    cd ./scripts
-    sudo python get-pip.py
-    sudo python -m pip install GitPython --upgrade
-    sudo python -m pip install intelhex --allow-external intelhex --allow-unverified intelhex
-    cd ..
-    ```
 
-    * For Debian / Ubuntu on 64bits/amd64 system see https://wiki.debian.org/Multiarch/HOWTO in order to enable multi architecture for i386 support.
-    * When multiarch is enabled you shall also install libc6-i686:i386 (Debian) or libc6:i386 (Ubuntu)
+##### 3-2-1-1) Prerequisites for Linux
 
-    ```
-    Note: 
-    For get-pip.py if you need a proxy for internet access set following variables before to launch
-    python get-pip.py:
-    export http_proxy=http://proxy.myproxy.com
-    export https_proxy=https://proxy.myproxy.com
-    sudo -E python get-pip.py
-    ```
+```
+cd ~
+sudo apt-get install git dfu-util python putty
+git clone https://github.com/hydrabus/hydrafw_hydranfc_shield_v2.git hydrafw_hydranfc_shield_v2 --recursive
+cd ~/hydrafw_hydranfc_shield_v2
+cd ./scripts
+sudo python get-pip.py
+sudo python -m pip install GitPython --upgrade
+sudo python -m pip install intelhex --allow-external intelhex --allow-unverified intelhex
+cd ..
+```
+
+ * For Debian / Ubuntu on 64bits/amd64 system see https://wiki.debian.org/Multiarch/HOWTO in order to enable multi architecture for i386 support.
+ * When multiarch is enabled you shall also install libc6-i686:i386 (Debian) or libc6:i386 (Ubuntu)
+
+Note: 
+For get-pip.py if you need a proxy for internet access set following variables before to launch
+python get-pip.py:
+
+```
+export http_proxy=http://proxy.myproxy.com
+export https_proxy=https://proxy.myproxy.com
+sudo -E python get-pip.py
+```
 
 ## 4) Start STM32CubeIDE v1.4 and Import project
 
