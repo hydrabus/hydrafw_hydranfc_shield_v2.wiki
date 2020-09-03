@@ -25,7 +25,7 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
 
 ### 3-2) Install developer tools and clone project repository
 #### 3-2-1) For Windows
-    ##### 3-2-1-1) Prerequisites for Windows
+ ##### 3-2-1-1) Prerequisites for Windows
     * Install git from http://msysgit.github.io
     * Install Python 3.x see https://www.python.org/downloads/windows
     *  Default Install Example: `C:\Python3\`
@@ -48,7 +48,7 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
     ```
 
 #### 3-2-1) For Linux
-    ##### 3-2-1-1) Prerequisites for Linux
+ ##### 3-2-1-1) Prerequisites for Linux
     ```
     cd ~
     sudo apt-get install git dfu-util python putty
