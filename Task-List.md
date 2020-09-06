@@ -37,7 +37,11 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
    - Thanks [gvinet](https://github.com/gvinet) for the pull request/contributions
    - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide-dnfc-mode for more details/examples
 
-- [x] Transparent mode see command `nfc-transp` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0))
+- [x] Transparent test mode see command `nfc-transp` (Added on 4 August 2020 commit [483f115](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/483f1150705f9b6ce49cd581029db4449f35c8d0) and commit [163bde1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/163bde1d24980031e1558723264a43be40dd6dec))
+- [x] Sniffer test mode see command  `sniff` (requires Logic Analyzer/Oscilloscope) (Added on 6 September 2020 commit [163bde1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/163bde1d24980031e1558723264a43be40dd6dec))
+
+- [x]  Add commands set-nfc-obsv / get-nfc-obsv in dnfc mode (it is a debug mode see ST25R3916 datasheet "Analog test and observation register 1" for more details) (Added on 6 September 2020 commit [163bde1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/163bde1d24980031e1558723264a43be40dd6dec)
+
 - [ ] Special stream mode
 
 ### User mode for NFC Shield v2 with `nfc` mode
@@ -57,6 +61,8 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
   - `connect` Connect to a smartcard (ISO 14443 A & B)
   - `send` Send APDU data to a card initialized with the connect command (only ISO 14443 A & B tags)
   - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide for more details/examples
+
+- [x]  Add commands set-nfc-obsv / get-nfc-obsv (it is a debug mode see ST25R3916 datasheet "Analog test and observation register 1" for more details) (Added on 6 September 2020 commit [c6ce078](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/c6ce0785417d5e53493b8f9e5e9758d3eac0e518)
 
 - [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
