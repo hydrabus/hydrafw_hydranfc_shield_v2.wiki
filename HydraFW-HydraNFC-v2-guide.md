@@ -1,8 +1,8 @@
 HydraNFC Shield v2 must be plugged on the front side of HydraBus! (PowerOff the HydraBus before to plug HydraNFC)
 
-This guide is updated towards firmware release [HydraBus v1 HydraNFC Shield v2 firmware v0.1 Beta](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/releases/tag/v0.1-beta) (`HydraFW (HydraBus v1/HydraNFC Shield v2) v0.1-beta-38-g1674a04 2020-08-16`)
+This guide is updated towards firmware release [HydraBus v1 HydraNFC Shield v2 firmware v0.1 Beta](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/releases/tag/v0.1-beta) (`HydraFW (HydraBus v1/HydraNFC Shield v2) v0.1-beta-66-gd3de9e6 2020-09-08`)
 
-# Read UID of any NFC(ISO14443A, ISO14443B, ISO15693, FELICA) Tag (NFC-A/B/V/F)
+# Read UID of any NFC Tag (ISO14443A, ISO14443B, ISO15693/Vicinity, FeliCa)(NFC-A/B/V/F)
 * Using console type `nfc` + **Enter** to enter NFC mode dedicated to HydraNFC Shield v2.
 * Choose the NFC technology to select for `scan` command using `nfc-all` (Note: you do not need to repeat this command all the time)
 * Example to read Type A Tag (MIFARE Classic MF1ICS50), place the tag on NFC Antenna and type following commands:
@@ -22,6 +22,12 @@ NFC-B 106-106 kb/s UID:00422099
 NFC> nfc-all
 NFC> scan
 NFC-V 26-26 kb/s UID:E00223001886A91D
+```
+* Example to read Type F Tag (FeliCa Lite-S RC-S966), place the tag on NFC Antenna and type following commands:
+```
+NFC> nfc-all
+NFC> scan
+NFC-F 212-212 kb/s UID:012E4CD8A3162EA1
 ```
 You can also define options for `scan` like `continuous` mode and its `period` (in millisecond) (default period is 1000ms).
 
