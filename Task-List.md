@@ -22,6 +22,29 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
   - Thanks [AAsyunkin-se](https://github.com/AAsyunkin-se) for the pull request/contributions
   - Pull Requests [#1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/1) & [#2](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/2)
 
+### User mode for NFC Shield v2 with `nfc` mode
+#### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
+- [ ] BBIO_NFC_SCAN
+- [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms) (Added on 12 July 2020 commit [517cd8f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614))
+- [x] Scan with options to scan tag NFC-A/B/ST25TB/V/F or ALL (NFC-A/B/V/F) (Added on 12 July 2020 commit [517cd8f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614))
+- [x] Scan add more details (Added on 2 August 2020 commit [28a8d48](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/28a8d480702797df47e59c30db5a50254dfc00d3))
+ - NFC-A/B/V/F add tag tx/rx bitrate in kbit/s
+ - NFC-A add Tag Type
+ - NFC-A add ATQA & SAK
+- [x]  Scan add ATS details on tag supporting it
+- [ ]  Scan return raw data of tags like NXP MIFARE Ultra Light tag
+
+- [x]  Command `connect` and `send` added
+  - Thanks [gvinet](https://github.com/gvinet) for the pull request/contributions 
+   - Connect to a smartcard (ISO 14443 A & B) or ISO 15693/Vicinity card
+   - Send APDU data to a card initialized with the connect command (only ISO 14443 A & B tags), or data with automatic CRC computation for ISO 15693/Vicinity cards.
+   - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide for more details/examples
+
+- [x]  Add commands set-nfc-obsv / get-nfc-obsv (it is a debug mode see ST25R3916 datasheet "Analog test and observation register 1" for more details) (Added on 6 September 2020 commit [c6ce078](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/c6ce0785417d5e53493b8f9e5e9758d3eac0e518)
+
+- [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
+- [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
+
 ### Debug/Developer mode for NFC Shield v2 with `dnfc` mode
 See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide-dnfc-mode
 - [ ] BBIO_NFC_LL
@@ -43,29 +66,6 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
 - [x]  Add commands set-nfc-obsv / get-nfc-obsv in dnfc mode (it is a debug mode see ST25R3916 datasheet "Analog test and observation register 1" for more details) (Added on 6 September 2020 commit [163bde1](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/163bde1d24980031e1558723264a43be40dd6dec)
 
 - [ ] Special stream mode
-
-### User mode for NFC Shield v2 with `nfc` mode
-#### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
-- [ ] BBIO_NFC_SCAN
-- [x] Scan with options scan once(by default) or `continuous` with `period` of scan (in ms) (Added on 12 July 2020 commit [517cd8f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614))
-- [x] Scan with options to scan tag NFC-A/B/ST25TB/V/F or ALL (NFC-A/B/V/F) (Added on 12 July 2020 commit [517cd8f](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/517cd8ffa63e80eefedb9fad09ddd84b434a5614))
-- [x] Scan add more details (Added on 2 August 2020 commit [28a8d48](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/28a8d480702797df47e59c30db5a50254dfc00d3))
- - NFC-A/B/V/F add tag tx/rx bitrate in kbit/s
- - NFC-A add Tag Type
- - NFC-A add ATQA & SAK
-- [x]  Scan add ATS details on tag supporting it
-- [ ]  Scan return raw data of tags like NXP MIFARE Ultra Light tag
-
-- [x] Connect, Send APDU data (for  (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239) & commit [e54dece](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/e54dececec9c16b1c9598100a43eb2a8d4d2ea15))
-  - Thanks [gvinet](https://github.com/gvinet) for the pull request/contributions 
-  - `connect` Connect to a smartcard (ISO 14443 A & B)
-  - `send` Send APDU data to a card initialized with the connect command (only ISO 14443 A & B tags)
-  - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide for more details/examples
-
-- [x]  Add commands set-nfc-obsv / get-nfc-obsv (it is a debug mode see ST25R3916 datasheet "Analog test and observation register 1" for more details) (Added on 6 September 2020 commit [c6ce078](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/c6ce0785417d5e53493b8f9e5e9758d3eac0e518)
-
-- [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
-- [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
 #### NFC Antenna features
 - [ ] BBIO_NFC_ANTENNA
