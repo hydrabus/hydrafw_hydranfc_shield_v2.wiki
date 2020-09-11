@@ -53,7 +53,7 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
  - NFC-A/B/V/F add tag tx/rx bitrate in kbit/s
  - NFC-A add Tag Type
  - NFC-A add ATQA & SAK
-- [ ]  Scan add ATS details on tag supporting it
+- [x]  Scan add ATS details on tag supporting it
 - [ ]  Scan return raw data of tags like NXP MIFARE Ultra Light tag
 
 - [x] Connect, Send APDU data (for  (Added on 22 August 2020 commit [97b760c](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/97b760c7a9701514de49a32ffdb1ffdb44c2b239) & commit [e54dece](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/e54dececec9c16b1c9598100a43eb2a8d4d2ea15))
