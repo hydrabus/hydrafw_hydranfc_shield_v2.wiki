@@ -30,7 +30,6 @@ This guide is updated towards firmware release [HydraBus v1 HydraNFC Shield v2 f
 **Hardware Informations:**
 ```
 dnfc2> show
-Selected technology: NFC-A/B/V/F
 Device: SPI2
 GPIO resistor: floating
 Mode: master
