@@ -30,6 +30,7 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 
 ### Documentation / Article
 * [HydraFW-HydraNFC-v2-guide](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide)
+* [HydraFW-HydraNFC-v2 Dev/Debug dnfc guide](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide-dnfc-mode)
 * [Read & Fuzz contactless smart cards with HydraNFC v2 (Part 1)](https://hydrabus.com/2020/08/29/read-fuzz-contactless-smart-cards-with-hydranfc-v2)
 * [Read & Fuzz contactless smart cards with HydraNFC v2 (Part 2)](https://hydrabus.com/2020/08/30/read-fuzz-contactless-smart-cards-with-hydranfc-v2-part-2)
 
