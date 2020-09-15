@@ -30,9 +30,9 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
 
 #### NFC Antenna features
 - [ ] BBIO_NFC_ANTENNA
-- [ ] Automatic tuning of the Antenna (AAT_A(Serial Capacitance) / AAT_B(Parallel Capacitance))
-- [ ] Manual tuning of the Antenna (to be done without any tag in final environment)
-- [ ] Add parameters to measure Antenna Amplitude(Vpp) and Phase(in °)
+- [x] Automatic tuning of the Antenna (AAT_A(Serial Capacitance) / AAT_B(Parallel Capacitance))
+- [x] Manual tuning of the Antenna (to be done without any tag in final environment)
+- [x] Add parameters to measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
 #### NFC Reader/Writer
