@@ -72,7 +72,8 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
 
 #### NFC Emulation ISO 14443A
 - [ ] BBIO_CARD_EMULATION to be improved
-- [ ] Emulation MIFARE Ultra Light tag
+- [x] Emulation MIFARE Ultra Light tag (Thanks to AAsyunkin-se for contribution)
+    - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/17
 - [ ] Clone MIFARE Ultra Light tag 
   - `clone-mf-ul` command add optional filename (64bytes raw file written to microsd same as `read-mf-ul`)
     - [ ] Read MIFARE Ultra Light card then Emulate it 
