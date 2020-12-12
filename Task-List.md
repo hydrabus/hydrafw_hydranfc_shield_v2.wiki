@@ -12,17 +12,29 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 * See also original repository https://github.com/hydrabus/st25r3916_decoder_dumps_sigrok
 
 ## HydraFW for HydraBus+HydraNFC Shield v2 TODO (with no specific order):
+
+### Generic
+- [x] RAM optimizations
+- See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/caf1bd1a84039d6b17db756c8f3746aae3bff8c8
+- See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f58614783e3b5826b7b9794188db7f0a22858b3b
+
 ### Documentation / Wiki
 - [ ] Write full documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
   - To be completed
 
 ### User mode for NFC Shield v2 with `nfc` mode
+- [ ] Refactor code for nfc mode before to release the v0.3
+  - [ ] nfc mode refactoring / cleanup
+
 #### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
 - [ ]  Scan return raw data of tags like NXP MIFARE Ultra Light tag
 - [ ] Add parameters to obtain details on tags RSSI, measure Antenna Amplitude(Vpp) and Phase(in °)
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
 ### Debug/Developer mode for NFC Shield v2 with `dnfc` mode
+- [ ] Refactor code for dnfc mode before to release the v0.3
+  - [ ] dnfc mode refactoring / cleanup
+
 See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide-dnfc-mode
 - [ ] BBIO_NFC_LL
 - [ ] Transparent test mode see command `nfc-transp` to be improved ...
