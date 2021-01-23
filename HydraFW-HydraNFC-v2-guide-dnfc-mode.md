@@ -120,7 +120,13 @@ dnfc2>
     - Read Analog Test and Observation Register 1 (Register OR 0x40)
       - `[0xFC 0x41 r]`
 
-For more details on ST25R3916 see:
+# TODO
+* Finalize code for following modes:
+  * `nfc-transp` Enter NFC Transparent Test Mode
+  * `nfc-stream` Enter NFC Stream Test Mode
+  * `sniff` Enter NFC Sniff Test Mode
+
+# For more details on ST25R3916
 * ST25R3916 Main page https://www.st.com/en/nfc/st25r3916.html
 * ST25R3916 Datasheet https://www.st.com/resource/en/datasheet/st25r3916.pdf
 * HydraNFC Shield v2 st25r3916 NFC chipset spi decoder/dumps for sigrok/PulseView
