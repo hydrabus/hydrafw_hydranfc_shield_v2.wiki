@@ -78,12 +78,12 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
     - [ ] Read MIFARE Classic tag
     - [ ] Write MIFARE Classic tag
 
-#### NFC Sniffer ISO 14443A
+#### NFC Sniffer ISO/IEC 14443A
 - [ ] BBIO_NFC_SNIFFER
 - [ ] Sniffer ISO 14443A 106 kbit/s (for both side PICC / PCD)
   - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/issues/19
 
-#### NFC Emulation ISO 14443A
+#### NFC Emulation ISO/IEC 14443A
 - [ ] BBIO_CARD_EMULATION to be improved
 - [x] Emulation MIFARE Ultra Light tag (Thanks to AAsyunkin-se for contribution)
     - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/17
@@ -92,10 +92,13 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
     - [ ] Read MIFARE Ultra Light card then Emulate it 
     - [ ] Add optional `filename` to save MIFARE Ultra Light tag data read (64bytes raw data of the Tag) to microSD
 
-- [ ] Emulation Vicinity (NFC-V) tag
-...
+#### NFC Emulation MIFARE Classic
+- [ ] Emulation MIFARE Classic tag
+
+#### NFC Emulation MIFARE DESfire 
 - [ ] Emulation MIFARE DESfire EV1 tag
 - [ ] Emulation MIFARE DESfire EV2 tag
 - [ ] Emulation MIFARE DESfire EV3 tag
-- [ ] Emulation MIFARE Classic tag
 
+#### NFC Emulation ISO/IEC 15693 (Vicinity)
+- [ ] Emulation Vicinity (NFC-V) tag
