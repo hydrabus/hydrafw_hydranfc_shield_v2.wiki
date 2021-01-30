@@ -81,6 +81,7 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
 #### NFC Sniffer ISO 14443A
 - [ ] BBIO_NFC_SNIFFER
 - [ ] Sniffer ISO 14443A 106 kbit/s (for both side PICC / PCD)
+  - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/issues/19
 
 #### NFC Emulation ISO 14443A
 - [ ] BBIO_CARD_EMULATION to be improved
