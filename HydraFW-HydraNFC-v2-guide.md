@@ -1,6 +1,6 @@
 HydraNFC Shield v2 must be plugged on the front side of HydraBus! (PowerOff the HydraBus before to plug HydraNFC)
 
-This guide is updated towards firmware release [HydraBus v1 HydraNFC Shield v2 firmware v0.2 Beta](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/releases/tag/v0.2-beta)
+This guide is updated towards firmware release [HydraBus v1 HydraNFC Shield v2 firmware v0.2.1 Beta](https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/releases/tag/v0.2.1-beta)
 
 # Selection of NFC technology
 You can use `nfc-a`, `nfc-b`, `nfc-st25tb`, `nfc-v` or `nfc-f` to select a specific NFC technology to be used with `scan` command
@@ -93,7 +93,7 @@ You can also define options for `scan` like `continuous` mode and its `period` (
 
 You can also read multiple tags (so far up to 4 on the reader) at same time as the firmware support full anti-collision (thanks to ST RFAL).
 
-# NFC Emulation ISO 14443A
+# NFC Emulation ISO 14443A & Mifare UltraLight
 
 ## Emulation ISO 14443A Tag UID
    - Example usage for 4 bytes UID:
@@ -110,6 +110,16 @@ You can also read multiple tags (so far up to 4 on the reader) at same time as t
    - Example usage 7 bytes UID:
       - `ce uid 01020304050607 sak 20 uri "hydrabus.com"`
       - `emul-t4t uri`
+
+## Emulation Mifare UltraLight
+   - Example usage 4 bytes UID:
+      - `ce uid 04010203 sak 00`
+      - `emul-mf-ul`
+   - Example usage 7 bytes UID:
+      - `ce uid 04010203040506 sak 00`
+      - `emul-mf-ul`
+
+Note: Mifare UltraLight first byte UID shall be 04 else it is not recognized by reader as Mifare UltraLight
 
 # Connect, Send APDU data
   - `connect` Connect to a smartcard (ISO 14443 A & B)
