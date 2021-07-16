@@ -20,6 +20,7 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 
 ### Documentation / Wiki
 - [ ] Write full documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
+  - [x] Emulation Mifare UltraLight (basic example)
   - To be completed
 
 ### nfc/dnfc/nfc bbio modes
