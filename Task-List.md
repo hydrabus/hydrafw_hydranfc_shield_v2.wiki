@@ -15,19 +15,21 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 
 ### Generic
 - [x] RAM optimizations
-- For more details see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/caf1bd1a84039d6b17db756c8f3746aae3bff8c8
-- For more details see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f58614783e3b5826b7b9794188db7f0a22858b3b
-
-- [x] Update RFAL to ST25RFAL002 V2.4.0 / 14-Jun-2021 (https://www.st.com/en/embedded-software/stsw-st25rfal002.html)
-  - For more details see https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/c95239c05475e5935f13c6845f9e3304d0bf563e
+- See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/caf1bd1a84039d6b17db756c8f3746aae3bff8c8
+- See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/f58614783e3b5826b7b9794188db7f0a22858b3b
 
 ### Documentation / Wiki
 - [ ] Write full documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
   - To be completed
 
-### User mode for NFC Shield v2 with `nfc` mode
-- [x] Refactor code for nfc mode before to release the v0.3
-  - [x] nfc mode refactoring / cleanup
+### nfc/dnfc/nfc bbio modes
+- [x] Update RFAL to ST25RFAL002 V2.4.0 / 14-Jun-2021 (https://www.st.com/en/embedded-software/stsw-st25rfal002.html)
+  - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/c95239c05475e5935f13c6845f9e3304d0bf563e
+- [x] Refactor code before to release the v0.3
+  - [x] nfc/dnfc/bbio mode refactoring / cleanup
+     - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/9db3eab1a04fe45252f543e126eaa997fd146123
+     - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/b2bb3a39e69eb2c7b978cbffb449338e4f6b46e6
+     - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/77ea467a6d4165111438fb19f9155696275e3ebe
 
 #### NFC Scan (Polling) of one ore multi-tags with Anti-Collision for NFC Technology NFC-A/B/V/F
 - [ ]  Scan return raw data of tags like NXP MIFARE Ultra Light tag
@@ -35,8 +37,6 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 - [ ] Add parameters to measure VDD, VDD_A, VDD_D, VDD_RF, VDD_AM in V
 
 ### Debug/Developer mode for NFC Shield v2 with `dnfc` mode
-- [x] Refactor code for dnfc mode before to release the v0.3
-  - [x] dnfc mode refactoring / cleanup
 
 See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide-dnfc-mode
 - [ ] BBIO_NFC_LL
