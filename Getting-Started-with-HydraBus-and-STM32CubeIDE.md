@@ -109,6 +109,10 @@ sudo -E python get-pip.py
     ![Clean Project OK](Clean_Project_OK.jpg)
 
 ## 6) Build the project
+  * To Enable Debug build (with symbols) you shall change Makefile
+    * export HYDRAFW_DEBUG ?= 0 to export HYDRAFW_DEBUG ?= 1
+![Project Enable Debug Build](Project_hydrafw_hydranfc_shield_v2_Enable_DebugBuild.jpg)
+
   * Select `hydrafw_hydranfc_shield_v2` project (click on project with right mouse button)
     * A contextual menu appears, select `Build Project`
     * Build shall display in Console `Build Finished. 0 errors`
