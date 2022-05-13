@@ -18,10 +18,11 @@ The aim of this page is to explain How to Build / Flash and Debug HydraBus firmw
   ![Connect STLINK-V3SET SWD/SWO/USART to HydraBus v1](HydraBus_v1_HydraNFC_Shield_v2_Debug_SWD_SWO_VCD_USART1_STLINK-V3SET.jpg)
 
 ## 3) Software requirements
-### 3-1) Install STM32CubeIDE v1.4 or more
+### 3-1) Install STM32CubeIDE v1.4 or more (tested with v1.9.0 too)
 * Download and install [STM32CubeIDE v1.4 or more for Linux or Windows](https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-ides/stm32cubeide.html#get-software)
   * Note1: STM32CubeIDE is free but it requires a registration on ST website to download it
   * Note2: All steps in this page have been validated with STM32CubeIDE v1.4.0 and using firmware https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/4638274402310b327aa2df5df8ccb05e2bc68964
+  * Note3: All steps in this page have been validated with STM32CubeIDE v1.9.0 and using firmware https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/commit/7457e1092a16faa43949f7b7410b6145f96b4785
 
 ### 3-2) Install developer tools and clone project repository
 
