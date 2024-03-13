@@ -145,5 +145,9 @@ Note: Mifare UltraLight first byte UID shall be 04 else it is not recognized by 
   67 00 
   ```
 
+For more advanced features see following tutorials:
+* [Read & Fuzz contactless smart cards with HydraNFC v2 (Part 1)](https://hydrabus.com/2020/08/29/read-fuzz-contactless-smart-cards-with-hydranfc-v2)
+* [Read & Fuzz contactless smart cards with HydraNFC v2 (Part 2)](https://hydrabus.com/2020/08/30/read-fuzz-contactless-smart-cards-with-hydranfc-v2-part-2)
+
 # Work In Progress todo
 Add SD, Show, more details ...
