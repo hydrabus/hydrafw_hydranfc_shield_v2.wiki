@@ -125,6 +125,7 @@ dnfc2>
   * `nfc-transp` Enter NFC Transparent Test Mode
   * `nfc-stream` Enter NFC Stream Test Mode
   * `sniff` Enter NFC Sniff Test Mode
+    * See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/issues/19
 
 # For more details on ST25R3916
 * ST25R3916 Main page https://www.st.com/en/nfc/st25r3916.html
