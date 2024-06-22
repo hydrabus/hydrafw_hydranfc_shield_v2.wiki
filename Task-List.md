@@ -21,7 +21,7 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 ### Documentation / Wiki
 - [ ] Write full documentation https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide
   - [x] Emulation Mifare UltraLight (basic example)
-  - To be completed
+  - To be completed (contributions are welcome)
 
 ### nfc/dnfc/nfc bbio modes
 - [x] Update RFAL to ST25RFAL002 V2.4.0 / 14-Jun-2021 (https://www.st.com/en/embedded-software/stsw-st25rfal002.html)
@@ -41,8 +41,8 @@ HydraNFC Shield v2 / ST25R39xx chipset NFC decoder available in [Sigrok/PulseVie
 
 See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC-v2-guide-dnfc-mode
 - [ ] BBIO_NFC_LL
-- [ ] Transparent test mode see command `nfc-transp` to be improved ...
-- [ ] Special stream mode to be improved ...
+- [ ] Transparent test mode see command `nfc-transp` to be improved ... (contributions are welcome)
+- [ ] Special stream mode to be improved ...  (contributions are welcome)
 
 #### NFC Antenna features
 - [ ] BBIO_NFC_ANTENNA
@@ -61,12 +61,17 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
     #### NFC Reader/Writer for NFC Forum Type 1 to 5 Tags
     For more details on NFC Forum Type 1 to 5 Tags see https://rfidcard.com/nfc-forum-tag-types/
 
+    Contributions are welcome to support following features
     - [ ] Read / Write NFC Forum (ISO 14443A) Type 1 Tag
     - [ ] Read / Write NFC Forum (ISO 14443A) Type 2 Tag
     - [ ] Read / Write NFC Forum (ISO 14443A) Type 4 Tag
     - [ ] Read / Write NFC Forum (ISO 14443A) Type 5 Tag
 
+
     #### NFC Reader/Writer (other/non NFC Forum compliant...)
+
+    Contributions are welcome to support following features
+
     - [ ] Write Vicinity (NFC-V) tag data
     - [ ] Read Vicinity (NFC-V) tag data
 
@@ -88,6 +93,8 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
   - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/issues/19
 
 #### NFC Emulation ISO/IEC 14443A
+ Contributions are welcome to support following features
+
 - [ ] BBIO_CARD_EMULATION to be improved
 - [x] Emulation MIFARE Ultra Light tag (Thanks to AAsyunkin-se for contribution)
     - See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/pull/17
@@ -97,12 +104,18 @@ See https://github.com/hydrabus/hydrafw_hydranfc_shield_v2/wiki/HydraFW-HydraNFC
     - [ ] Add optional `filename` to save MIFARE Ultra Light tag data read (64bytes raw data of the Tag) to microSD
 
 #### NFC Emulation MIFARE Classic
+Contributions are welcome to support following feature
+
 - [ ] Emulation MIFARE Classic tag
 
-#### NFC Emulation MIFARE DESfire 
+#### NFC Emulation MIFARE DESfire
+Contributions are welcome to support following features
+
 - [ ] Emulation MIFARE DESfire EV1 tag
 - [ ] Emulation MIFARE DESfire EV2 tag
 - [ ] Emulation MIFARE DESfire EV3 tag
 
 #### NFC Emulation ISO/IEC 15693 (Vicinity)
+Contributions are welcome to support following feature
+
 - [ ] Emulation Vicinity (NFC-V) tag
